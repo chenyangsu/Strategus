@@ -1377,8 +1377,8 @@ EvidenceSynthesisModule <- R6::R6Class(
       metaAfter <- tryCatch(
         {
           metafor::rma(
-            yi = groupAfter$stdDiffBefore,
-            vi = groupAfter$stdDiffVarBefore,
+            yi = groupAfter$stdDiffAfter,
+            vi = groupAfter$stdDiffVarAfter,
             control = list(iter.max = 2000)
           )
         },
